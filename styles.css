@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    justify-content: center;
+    background-color: cornflowerblue;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.mainGrid {
+    display: grid;
+    padding: 10px;
+    grid-template-columns: 200px 2fr 1fr;
+    grid-template-rows: auto 150px 1fr;
+    background-color: aqua;
+    gap: 10px;
+    min-height: 100vh;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    background-color: cornflowerblue;
+    padding: 20px;
+}
+
+p {
+    color: white;
+}
